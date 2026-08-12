@@ -1,0 +1,16 @@
+{
+  "protocol": "leakage_free_nested_validation",
+  "base_seed": 42,
+  "fold_seed_rule": "every fold and every stochastic component uses the fixed base seed",
+  "deterministic_algorithms": true,
+  "test_usage": "outer-test data are excluded from training and validation and are accessed once after best-checkpoint selection",
+  "validation_usage": "one complete rotating fold exclusively controls LR scheduling and best-checkpoint selection; training always runs all 200 epochs",
+  "ablation": {
+    "no_fingerprint": false,
+    "no_graph": false,
+    "no_motif": false,
+    "no_interaction": false,
+    "no_loffi": false,
+    "no_condition": false
+  }
+}
